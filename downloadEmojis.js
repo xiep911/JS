@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         B站表情包下载2
 // @namespace    http://tampermonkey.net/
-// @version      1.8.3
+// @version      1.8.4
 // @description  批量下载B站表情包/收藏集图片
 // @author       jzh
 // @author       xp911
@@ -10,8 +10,8 @@
 // @icon         https://www.bilibili.com/favicon.ico
 // @require      https://cdnjs.cloudflare.com/ajax/libs/jszip/2.6.1/jszip.min.js
 // @license      MIT
-// @downloadURL  https://github.com/xiep911/JS/blob/main/downloadEmojis.js
-// @updateURL  https://github.com/xiep911/JS/blob/main/downloadEmojis.js
+// @downloadURL  https://github.com/xiep911/JS/raw/refs/heads/main/downloadEmojis.js
+// @updateURL  https://github.com/xiep911/JS/raw/refs/heads/main/downloadEmojis.js
 // ==/UserScript==
 
 (function() {
